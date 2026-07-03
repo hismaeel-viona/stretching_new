@@ -1,0 +1,4 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="LauncherIcon.png" />
+    <bitmap id="StorePreview" filename="StorePreview.png" />
+</drawables>

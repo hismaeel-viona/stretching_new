@@ -1,0 +1,9 @@
+{
+  "monkeyC.jungleFiles": [
+    "${workspaceFolder}/monkey.jungle"
+  ],
+  "files.associations": {
+    "*.mc": "monkey-c",
+    "*.jungle": "properties"
+  }
+}

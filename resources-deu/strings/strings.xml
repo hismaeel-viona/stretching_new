@@ -1,0 +1,19 @@
+<strings>
+    <string id="AppName">Dehnen</string>
+    <string id="menu_label_Timer">Intervall Dehnen</string>
+    <string id="menu_label_Rest">Intervall Wechsel</string>
+    <string id="menu_label_Rep">Wiederholungen</string>
+    <string id="menu_label_Vibrate">Vibration</string>
+    <string id="menu_label_Sound">Ton</string>
+    <string id="menu_label_Light">Beleuchtung</string>
+    <string id="menu_label_Autostart">Autostart</string>
+    <string id="main_label_Stretch">Dehnen</string>
+    <string id="main_label_Rest">Wechsel</string>
+    <string id="menu_label_Recording">Aufzeichnung</string>
+    <string id="unit_Duration">s</string>
+    <string id="unit_Rep">wdh</string>
+    <string id="setup_label">Einrichtung</string>
+    <string id="settings_ActivityName">Aktivitätsname</string>
+    <string id="TimeInPowerZone">Dehnzeit</string>
+    <string id="TimeStanding">Wechselzeit</string>
+</strings>

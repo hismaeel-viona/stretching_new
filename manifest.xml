@@ -1,0 +1,33 @@
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application
+        id="DEC2941C5F814037B8586001237FBFAD"
+        type="watch-app"
+        name="@Strings.AppName"
+        entry="StretchApp"
+        launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="2.4.0"
+        version="1.0.0">
+        <iq:products>
+            <iq:product id="vivoactive3"/>
+            <iq:product id="fenix5"/>
+            <iq:product id="fenix5s"/>
+            <iq:product id="fenix5x"/>
+            <iq:product id="fr935"/>
+            <iq:product id="fr735xt"/>
+            <iq:product id="approachs60"/>
+            <iq:product id="d2charlie"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Fit"/>
+            <iq:uses-permission id="FitContributor"/>
+            <iq:uses-permission id="Sensor"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>deu</iq:language>
+            <iq:language>eng</iq:language>
+            <iq:language>ita</iq:language>
+            <iq:language>spa</iq:language>
+            <iq:language>swe</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>

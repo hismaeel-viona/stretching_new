@@ -1,0 +1,19 @@
+<strings>
+    <string id="AppName">Stretch</string>
+    <string id="menu_label_Timer">Stretch interval</string>
+    <string id="menu_label_Rest">Transition interval</string>
+    <string id="menu_label_Rep">Repetition</string>
+    <string id="menu_label_Vibrate">Vibrate</string>
+    <string id="menu_label_Sound">Sound</string>
+    <string id="menu_label_Light">Backlight</string>
+    <string id="menu_label_Autostart">Autostart</string>
+    <string id="main_label_Stretch">Stretch</string>
+    <string id="main_label_Rest">Transition</string>
+    <string id="menu_label_Recording">Recording</string>
+    <string id="unit_Duration">s</string>
+    <string id="unit_Rep">rep</string>
+    <string id="setup_label">Setup</string>
+    <string id="settings_ActivityName">Activity Name</string>
+    <string id="TimeInPowerZone">Stretch time</string>
+    <string id="TimeStanding">Transition time</string>
+</strings>

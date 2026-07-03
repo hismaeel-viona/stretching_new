@@ -1,0 +1,23 @@
+{
+  "name": "Stretch Modern Connect IQ",
+  "build": {
+    "context": ".",
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "garmin.monkey-c"
+      ],
+      "settings": {
+        "monkeyC.jungleFiles": [
+          "${workspaceFolder}/monkey.jungle"
+        ]
+      }
+    }
+  },
+  "remoteEnv": {
+    "CONNECTIQ_HOME": "/opt/connectiq-sdk"
+  },
+  "postCreateCommand": "scripts/install-connectiq-sdk.sh latest || true; scripts/check-env.sh || true"
+}

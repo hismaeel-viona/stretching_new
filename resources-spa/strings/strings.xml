@@ -1,0 +1,19 @@
+<strings>
+    <string id="AppName">Estirar</string>
+    <string id="menu_label_Timer">Estirar por intervalo</string>
+    <string id="menu_label_Rest">Cambio por intervalo</string>
+    <string id="menu_label_Rep">Repeticiones</string>
+    <string id="menu_label_Vibrate">Vibracion</string>
+    <string id="menu_label_Sound">Sonido</string>
+    <string id="menu_label_Light">Alumbrado</string>
+    <string id="menu_label_Autostart">Inicio automatico</string>
+    <string id="main_label_Stretch">Estirar</string>
+    <string id="main_label_Rest">Cambio</string>
+    <string id="menu_label_Recording">Grabacion</string>
+    <string id="unit_Duration">s</string>
+    <string id="unit_Rep">rep</string>
+    <string id="setup_label">Preparar</string>
+    <string id="settings_ActivityName">Nombre actividad</string>
+    <string id="TimeInPowerZone">Tiempo estirar</string>
+    <string id="TimeStanding">Tiempo cambio</string>
+</strings>

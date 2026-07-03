@@ -1,0 +1,7 @@
+<menu id="MainMenu">
+    <menu-item id="timer" label="@Strings.menu_label_Timer"/>
+    <menu-item id="rest" label="@Strings.menu_label_Rest"/>
+    <menu-item id="repetition" label="@Strings.menu_label_Rep"/>
+    <menu-item id="autostart" label="@Strings.menu_label_Autostart"/>
+    <menu-item id="recording" label="@Strings.menu_label_Recording"/>
+</menu>
